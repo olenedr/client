@@ -7,7 +7,7 @@ namespace Gemini\Enums;
  *
  * https://ai.google.dev/api/generate-content#ImageConfig
  */
-enum ImageConfigResolution: string
+enum ImageSize: string
 {
     /**
      * 1K
